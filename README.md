@@ -1,4 +1,4 @@
-Jacobina-Seismic-Discrimination — Description of the developed codes
+# Jacobina-Seismic-Discrimination — Description of the developed codes
 To achieve the results of our article on the elaboration and discrimination of events in the municipality of Jacobina, we developed four codes.
 
 1. Event detection and extraction of LPC coefficients_ Case of March 4, station 1, JAC1_063.ipynb
